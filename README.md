@@ -1,1 +1,3 @@
 # Media Archiving Services
+
+Blockchain solution designed to manage digital preservation workflows for media content. This contract handles content registration with secure hash storage, metadata coordination through URI references, and decentralized access management. Built using Clarity's principal-based authentication and map storage for efficient archive tracking. The system enables archivists to digitize content, assign storage locations, update preservation status, and grant retrieval permissions to authorized users. Perfect for institutions managing historical media collections where immutable records and transparent access control are essential.
